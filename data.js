@@ -1,3 +1,4 @@
+let russianSatellitesCount = 30;
 const SAVE_KEY = 'readTheNewsSave_v1';
 const costMultiplier = 1.15;
 
