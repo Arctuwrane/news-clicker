@@ -668,5 +668,10 @@ const unlockedHeadlines = [
   {
     requires: 'ai_supercore',
     text: () => `The matrix will definitely be coming`
+  },
+  // --- Building-Locked Headlines ---
+  {
+    requiresBuilding: 'paperboy',
+    text: () => `Local kid throws newspaper directly through living room window!`
   }
 ];
