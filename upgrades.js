@@ -657,7 +657,7 @@ const networkUpgrades = [
     id: 'engine_compatible',
     name: 'Engine-Compatible',
     cost: 150000000000000000000,
-    requiresUpgrade: 'the_infinity_engine',
+    requiresUpgrade: 'infinity_engine',
     description: 'x2 Global News Network NPS',
     quote: '"Now the possibilities are limitless!"',
     purchased: false
