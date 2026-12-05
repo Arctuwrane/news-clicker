@@ -1,5 +1,5 @@
 let recentHeadlines = [];
-const HEADLINE_COOLDOWN = 10;
+const HEADLINE_COOLDOWN = 60;
 let tickerUnlocked = false;
 let isTickerPaused = false;
 let tickerInterval = null;
@@ -27,6 +27,7 @@ function updateTicker(isManualSkip = false) {
     .filter(({ entry }) => {
       if (typeof entry === 'function') return true;
       if (entry.requires && !hasUpgrade(entry.requires)) return false;
+      if (entry.requiresBuilding && getBuildingCount(entry.requiresBuilding) < 1) return false;
       if (typeof entry.condition === 'function' && !entry.condition()) return false;
       return true;
     });
