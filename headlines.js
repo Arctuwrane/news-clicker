@@ -8,7 +8,8 @@ const wordsOfTheDay = [
   "67",
   "Lakukuracha",
   "[input word here]",
-  "squeakybananapeel"
+  "squeakybananapeel",
+  "huss",
 ];
 
 const hybridAnimals = [
@@ -106,6 +107,10 @@ const unlockedHeadlines = [
   () => '"Verily, your audacity shall not be bereft of repercussions, for every quantum of action, be it benevolent or malevolent, precipitates a reaction of commensurate magnitude. The trajectories you chart in this mortal coil shall dictate whether your twilight years are haunted by spectral revenants of karmic debt or by beatific entities born of youthful sagacity. The topological contours of your existence, the paths your pedestrian locomotion shall traverse, are yours to architect—whether towards the zenith of elevated plateaus or the nadir of rapacious abysses. While deterministic chaos may circumscribe certain parameters of your existence, your cognitive and affective domains remain within your purview; ergo, you are the arbiter of your own volition, whether it be aligned with constructive or destructive paradigms." - A Wise Man',
   () => 'Hundreds trip over squeakybananapeels worldwide!',
   () => 'Watch out for squeakybananapeels!',
+  () => 'I said the CC, no one caught me',
+  () => '67 ain\'t not funny no more',
+  () => '67 was always funny before',
+  () => 'The CC ain\'t got nothin\' on me'
 
   // --- Upgrade-Locked Headlines ---
   {
