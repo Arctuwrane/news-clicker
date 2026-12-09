@@ -110,7 +110,8 @@ const unlockedHeadlines = [
   () => 'I said the CC, no one caught me',
   () => '67 ain\'t not funny no more',
   () => '67 was always funny before',
-  () => 'The CC ain\'t got nothin\' on me'
+  () => 'The CC ain\'t got nothin\' on me',
+  () => 'try out this cool video: https://youtu.be/dQw4w9WgXcQ'
 
   // --- Upgrade-Locked Headlines ---
   {
