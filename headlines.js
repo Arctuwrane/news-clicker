@@ -114,7 +114,8 @@ const unlockedHeadlines = [
   () => 'try out this cool video: https://youtu.be/dQw4w9WgXcQ',
   () => '"Never gonna give you up" - A Wise Man',
   () => 'Person of the Year: Rick Astley',
-  () => 'Happiness can be found in the darkest times, as long as you turn on the light'
+  () => 'Happiness can be found in the darkest times, as long as you turn on the light',
+  () => 'Best Employee: Mathieu Francis Manly'
 
   // --- Upgrade-Locked Headlines ---
   {
