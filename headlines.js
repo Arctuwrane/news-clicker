@@ -113,7 +113,8 @@ const unlockedHeadlines = [
   () => 'The CC ain\'t got nothin\' on me',
   () => 'try out this cool video: https://youtu.be/dQw4w9WgXcQ',
   () => '"Never gonna give you up" - A Wise Man',
-  () => 'Person of the Year: Rick Astley'
+  () => 'Person of the Year: Rick Astley',
+  () => 'Happiness can be found in the darkest times, as long as you turn on the light'
 
   // --- Upgrade-Locked Headlines ---
   {
